@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AshyBoxy youtube styles
 @namespace      ashyboxy.xyz/styles/youtube
-@version        0.2.5
+@version        0.2.6
 @description    youtube styles
 @author         AshyBoxy
 ==/UserStyle== */
@@ -264,6 +264,17 @@
             bottom: unset;
             transform: inherit;
             opacity: inherit;
+
+            /* these two remove the permanent highlight circle around the menu button
+            ::before is the black background and box which prevents text being drawn under the highlight
+            ::after is the highlight itself
+            */
+            &::before {
+                display: none;
+            }
+            &::after {
+                display: none;
+            }
         }
 
         /* thumbnail size */
