@@ -1,14 +1,11 @@
 /* ==UserStyle==
 @name           AshyBoxy youtube styles
 @namespace      ashyboxy.xyz/styles/youtube
-@version        0.2.4
+@version        0.2.5
 @description    youtube styles
 @author         AshyBoxy
 ==/UserStyle== */
 @-moz-document domain("youtube.com") {
-    /* TODO:
-        enabling channel avatars on sidebar recommended videos seems easily doable
-    */
 
     /* videos per row */
     :root {
@@ -65,9 +62,8 @@
         backdrop-filter: none;
     }
 
-    /* hide shorts shelf in watch next recommendations */
-    /*ytd-item-section-renderer.ytd-watch-next-secondary-results-renderer > #contents >*/
-    ytd-reel-shelf-renderer {
+    /* hide shorts shelf except on the history page */
+    ytd-browse:not([page-subtype="history"]) ytd-reel-shelf-renderer, ytd-watch-flexy ytd-reel-shelf-renderer {
         display: none;
     }
 
@@ -187,6 +183,9 @@
         youtube calculates which way it should be directed using some helper functions
         they're too obfuscated for me to figure out
         but .ytLockupViewModelVertical is used for e.g. in single column mode, so we can't just make it always horizontal
+
+        unfortunately youtube removes mix (and possibly playlist) descriptions/credits when using the vertical layout on the watch page
+        it's being entirely just not added, not just hidden with css, unlike e.g. channel icons. i'm not sure where you'd get the data from to add back with a userscript
     */
     ytd-watch-flexy[is-two-columns_] {
         .ytLockupViewModelVertical {
