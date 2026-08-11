@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AshyBoxy youtube styles
 @namespace      ashyboxy.xyz/styles/youtube
-@version        0.2.6
+@version        0.2.7
 @description    youtube styles
 @author         AshyBoxy
 ==/UserStyle== */
@@ -288,6 +288,20 @@
     /* hide the ai button */
     #flexible-item-buttons > yt-button-view-model:has(>button-view-model>button[aria-label="Ask"]) {
         display: none;
+    }
+
+    /* make view counts say "180k views" intead of "> 180k" or whatever the dumb icon is */
+    yt-content-metadata-view-model.ytContentMetadataViewModelHost > .ytContentMetadataViewModelMetadataRow:has(>.ytIconWrapperHost) {
+        > .ytIconWrapperHost {
+            display: none;
+        }
+        /* views text */
+        > :nth-child(1 of .ytAttributedStringHost)::after {
+            content: " views";
+        }
+        .ytContentMetadataViewModelDelimiter::after {
+            content: "•";
+        }
     }
 
     /* make the collapsed description box take up more space */
