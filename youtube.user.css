@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AshyBoxy youtube styles
 @namespace      ashyboxy.xyz/styles/youtube
-@version        0.2.7
+@version        0.2.8
 @description    youtube styles
 @author         AshyBoxy
 ==/UserStyle== */
@@ -302,6 +302,17 @@
         .ytContentMetadataViewModelDelimiter::after {
             content: "•";
         }
+    }
+
+    /* prevent the player from taking up too much vertical space */
+    ytd-watch-flexy {
+        /* this seems to be the value on the old ui for me */
+        --ashyboxy-flexy-space-below-player-min: 92px;
+        --ashyboxy-flexy-space-below-player: max(var(--ashyboxy-flexy-space-below-player-min), var(--ytd-watch-flexy-space-below-player));
+        /* these calculations should match vanilla youtube */
+        --ytd-watch-flexy-non-player-height: calc(var(--ytd-watch-flexy-masthead-height) + var(--ytd-watch-flexy-top-padding) + var(--ashyboxy-flexy-space-below-player));
+        --ytd-watch-flexy-max-player-height: calc(100vh - var(--ytd-watch-flexy-masthead-height) - var(--ytd-watch-flexy-top-padding) - var(--ashyboxy-flexy-space-below-player));
+        --ytd-watch-flexy-max-player-width: calc((100vh - var(--ytd-watch-flexy-masthead-height) - var(--ytd-watch-flexy-top-padding) - var(--ashyboxy-flexy-space-below-player))*(var(--ytd-watch-flexy-width-ratio)/var(--ytd-watch-flexy-height-ratio)));
     }
 
     /* make the collapsed description box take up more space */
