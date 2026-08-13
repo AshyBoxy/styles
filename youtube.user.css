@@ -342,4 +342,10 @@
         /* make it take as much space as possible, force other stuff in the row to use its min width */
         flex-grow: 100;
     }
+
+    /* hide the light rim on buttons */
+    /* this is probably not all the buttons */
+    :is(button-view-model, .ytSpecButtonViewModelHost, yt-button-shape, segmented-like-dislike-button-view-model) .contribYtLightShapeStaticRimLightTonal::before {
+        background: unset;
+    }
 }
