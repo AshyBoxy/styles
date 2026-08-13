@@ -323,6 +323,7 @@
             width: 24px !important;
             height: 24px !important;
         }
+        margin-left: -6px;
     }
     /* description buttons can have their size changed without the userscript */
     /* no i'm not particularly happy about these being duplicate rules */
@@ -333,6 +334,7 @@
             width: 24px !important;
             height: 24px !important;
         }
+        margin-left: -6px;
     }
 
     /* make the collapsed description box take up more space */
