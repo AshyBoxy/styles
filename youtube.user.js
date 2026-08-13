@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         glup
+// @name         AshyBoxy youtube styles script
 // @namespace    ashyboxy.xyz/styles/scripts/youtube
-// @version      0.1.0
+// @version      0.1.1
 // @description  youtube nonsense
 // @author       AshyBoxy
 // @updateURL    https://raw.githubusercontent.com/AshyBoxy/styles/refs/heads/master/youtube.user.css
