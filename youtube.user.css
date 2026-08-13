@@ -315,6 +315,26 @@
         --ytd-watch-flexy-max-player-width: calc((100vh - var(--ytd-watch-flexy-masthead-height) - var(--ytd-watch-flexy-top-padding) - var(--ashyboxy-flexy-space-below-player))*(var(--ytd-watch-flexy-width-ratio)/var(--ytd-watch-flexy-height-ratio)));
     }
 
+    /* make the icons on below player buttons (like, share, buttons in the description box). needs the userscript */
+    #primary #below ytd-watch-metadata :is(.ytSpecButtonViewModelHost, yt-button-shape) .ytSpecButtonShapeNextIcon.ab-button-touched {
+        &, > :is(span.ytIconWrapperHost, yt-icon) {
+            /* these are set directly on the element for the >:is ones */
+            /* 18px in new ui, 24px in old ui */
+            width: 24px !important;
+            height: 24px !important;
+        }
+    }
+    /* description buttons can have their size changed without the userscript */
+    /* no i'm not particularly happy about these being duplicate rules */
+    #primary #below ytd-watch-metadata #bottom-row :is(.ytSpecButtonViewModelHost, yt-button-shape) .ytSpecButtonShapeNextIcon {
+        &, > :is(span.ytIconWrapperHost, yt-icon) {
+            /* these are set directly on the element for the >:is ones */
+            /* 18px in new ui, 24px in old ui */
+            width: 24px !important;
+            height: 24px !important;
+        }
+    }
+
     /* make the collapsed description box take up more space */
     #bottom-row > #description {
         /* make it take as much space as possible, force other stuff in the row to use its min width */
