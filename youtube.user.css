@@ -77,6 +77,11 @@
     .yt-thumbnail-view-model--medium, .ytThumbnailViewModelMedium {
         border-radius: 4px;
     }
+    /* sidebar playlist item */
+    ytd-playlist-panel-video-renderer a#thumbnail {
+        /* yes, very slightly less rounded than other thumbnails */
+        border-radius: 3px;
+    }
     /* mix stack */
     .collections-stack-wiz__collection-stack1, .collections-stack-wiz__collection-stack2, .ytCollectionsStackCollectionStack1, .ytCollectionsStackCollectionStack2 {
         border-radius: 4px;
