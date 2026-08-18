@@ -109,14 +109,17 @@
         border-radius: 4px !important;
     }
 
-    .yt-spec-button-shape-next--size-m {
+    :root {
         --ashyboxy-button-radius: 10px;
+    }
+    .yt-spec-button-shape-next--size-m, .ytSpecButtonShapeNextSizeM,
+    .ytSegmentedLikeDislikeButtonViewModelLightShape {
         border-radius: var(--ashyboxy-button-radius);
     }
-    .yt-spec-button-shape-next--size-m.yt-spec-button-shape-next--segmented-start {
+    .yt-spec-button-shape-next--size-m.yt-spec-button-shape-next--segmented-start, .ytSpecButtonShapeNextHost.ytSpecButtonShapeNextSegmentedStart {
         border-radius: var(--ashyboxy-button-radius) 0 0 var(--ashyboxy-button-radius);
     }
-    .yt-spec-button-shape-next--size-m.yt-spec-button-shape-next--segmented-end {
+    .yt-spec-button-shape-next--size-m.yt-spec-button-shape-next--segmented-end, .ytSpecButtonShapeNextHost.ytSpecButtonShapeNextSegmentedEnd {
         border-radius: 0 var(--ashyboxy-button-radius) var(--ashyboxy-button-radius) 0;
     }
     ytd-button-renderer.ytd-live-chat-frame {
