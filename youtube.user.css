@@ -86,6 +86,22 @@
     ytd-video-preview > #video-preview-container > #media-container {
         border-radius: 4px;
     }
+    /* hide the thumbnail of hovered videos */
+    /* sometimes to preview player is placed a few pixels off and the thumbnail can leak in from underneath, which looks bad */
+    /* this solves that at the cost of not looking great if the preview player happens to not exist */
+    .ytLockupViewModelHost yt-thumbnail-view-model > .ytThumbnailViewModelImage {
+        background-color: #000;
+        >img {
+            transition-property: opacity;
+            transition-duration: 0.3s;
+        }
+    }
+    .ytLockupViewModelHost:has(>.ytSpecTouchFeedbackShapeHovered) yt-thumbnail-view-model > .ytThumbnailViewModelImage {
+        >img {
+            /* display: none; */
+            opacity: 0;
+        }
+    }
 
     /* webscrobbler text */
     #scrobbler-infobox-el {
