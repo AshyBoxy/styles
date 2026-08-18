@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AshyBoxy youtube styles
 @namespace      ashyboxy.xyz/styles/youtube
-@version        0.2.9
+@version        0.2.10
 @description    youtube styles
 @author         AshyBoxy
 ==/UserStyle== */
@@ -103,6 +103,9 @@
     }
 
     ytd-player {
+        border-radius: 4px !important;
+    }
+    #player.skeleton.flexy #player-api {
         border-radius: 4px !important;
     }
 
