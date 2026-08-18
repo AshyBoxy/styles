@@ -110,30 +110,34 @@
     }
 
     :root {
-        --ashyboxy-button-radius: 10px;
+        --ashyboxy-button-radius-xs: 2px;
+        --ashyboxy-button-radius-m: 10px;
+    }
+    .ytSpecButtonShapeNextSizeXs {
+        border-radius: var(--ashyboxy-button-radius-xs);
     }
     .yt-spec-button-shape-next--size-m, .ytSpecButtonShapeNextSizeM,
     .ytSegmentedLikeDislikeButtonViewModelLightShape {
-        border-radius: var(--ashyboxy-button-radius);
+        border-radius: var(--ashyboxy-button-radius-m);
     }
     .yt-spec-button-shape-next--size-m.yt-spec-button-shape-next--segmented-start, .ytSpecButtonShapeNextHost.ytSpecButtonShapeNextSegmentedStart {
-        border-radius: var(--ashyboxy-button-radius) 0 0 var(--ashyboxy-button-radius);
+        border-radius: var(--ashyboxy-button-radius-m) 0 0 var(--ashyboxy-button-radius-m);
     }
     .yt-spec-button-shape-next--size-m.yt-spec-button-shape-next--segmented-end, .ytSpecButtonShapeNextHost.ytSpecButtonShapeNextSegmentedEnd {
-        border-radius: 0 var(--ashyboxy-button-radius) var(--ashyboxy-button-radius) 0;
+        border-radius: 0 var(--ashyboxy-button-radius-m) var(--ashyboxy-button-radius-m) 0;
     }
     ytd-button-renderer.ytd-live-chat-frame {
         /*border-radius: 4px !important;*/
         /* the border looks weird with no margin and i'm too lazy to fix it */
         margin: 4px !important;
         .yt-spec-button-shape-next {
-            --ashyboxy-button-radius: 4px;
+            --ashyboxy-button-radius-m: 4px;
         }
     }
 
     .yt-spec-button-shape-next--size-xs {
-        --ashyboxy-button-radius: 4px;
-        border-radius: var(--ashyboxy-button-radius);
+        --ashyboxy-button-radius-m: 4px;
+        border-radius: var(--ashyboxy-button-radius-m);
     }
 
     #description.ytd-watch-metadata, #description-interaction > div,
