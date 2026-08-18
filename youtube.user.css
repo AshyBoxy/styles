@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AshyBoxy youtube styles
 @namespace      ashyboxy.xyz/styles/youtube
-@version        0.2.10
+@version        0.2.11
 @description    youtube styles
 @author         AshyBoxy
 ==/UserStyle== */
@@ -78,7 +78,7 @@
         border-radius: 4px;
     }
     /* mix stack */
-    .collections-stack-wiz__collection-stack1, .collections-stack-wiz__collection-stack2 {
+    .collections-stack-wiz__collection-stack1, .collections-stack-wiz__collection-stack2, .ytCollectionsStackCollectionStack1, .ytCollectionsStackCollectionStack2 {
         border-radius: 4px;
     }
 
