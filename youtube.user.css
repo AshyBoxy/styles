@@ -81,6 +81,11 @@
     .collections-stack-wiz__collection-stack1, .collections-stack-wiz__collection-stack2, .ytCollectionsStackCollectionStack1, .ytCollectionsStackCollectionStack2 {
         border-radius: 4px;
     }
+    /* preview player */
+    /* hopefully this is only used over top of thumbnails */
+    ytd-video-preview > #video-preview-container > #media-container {
+        border-radius: 4px;
+    }
 
     /* webscrobbler text */
     #scrobbler-infobox-el {
