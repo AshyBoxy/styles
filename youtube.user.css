@@ -103,6 +103,13 @@
         }
     }
 
+    ytd-multi-page-menu-renderer[menu-style="multi-page-menu-style-type-notifications"] {
+        border-radius: 4px;
+        border-width: 1px;
+        border-color: #00000030;
+        border-style: solid;
+    }
+
     /* webscrobbler text */
     #scrobbler-infobox-el {
         > span {
