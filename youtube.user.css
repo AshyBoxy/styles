@@ -181,6 +181,9 @@
     .ytd-playlist-panel-renderer, ytd-live-chat-frame {
         border-radius: 6px !important;
     }
+    ytd-playlist-panel-video-renderer.ytd-playlist-panel-renderer {
+        border-radius: 0 !important;
+    }
 
     .ytChipShapeChip {
         border-radius: 4px;
