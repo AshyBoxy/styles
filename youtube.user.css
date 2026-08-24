@@ -341,14 +341,15 @@
 
     /* make view counts say "180k views" intead of "> 180k" or whatever the dumb icon is */
     yt-content-metadata-view-model.ytContentMetadataViewModelHost > .ytContentMetadataViewModelMetadataRow:has(>.ytIconWrapperHost) {
-        > .ytIconWrapperHost {
+        /* avoid targeting channel icons like verified */
+        > .ytIconWrapperHost:has(+.ytAttributedStringHost) {
             display: none;
+            & + .ytContentMetadataViewModelDelimiter::after {
+                content: " views";
+            }
         }
-        /* views text */
-        > :nth-child(1 of .ytAttributedStringHost)::after {
-            content: " views";
-        }
-        .ytContentMetadataViewModelDelimiter::after {
+        /* needs to not apply after channel icons */
+        .ytAttributedStringHost + .ytContentMetadataViewModelDelimiter::after {
             content: "•";
         }
     }
