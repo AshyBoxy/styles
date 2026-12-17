@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AshyBoxy youtube styles
 @namespace      ashyboxy.xyz/styles/youtube
-@version        0.2.15
+@version        0.2.16
 @description    youtube styles
 @author         AshyBoxy
 ==/UserStyle== */
@@ -397,5 +397,11 @@
     /* this is probably not all the buttons */
     :is(button-view-model, .ytSpecButtonViewModelHost, yt-button-shape, segmented-like-dislike-button-view-model) .contribYtLightShapeStaticRimLightTonal::before {
         background: unset;
+    }
+
+    /* make below player video titles not use the weird new font */
+    /* "YouTube Marquee" */
+    h1.ytd-watch-metadata {
+        font-family: Roboto, sans-serif;
     }
 }
